@@ -2,7 +2,7 @@
 
 Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **site** o lê. Só entra aqui o que é público: versões, links, guia e pedidos. Nada interno, nenhuma chave, nenhum dado de cliente.
 
-Última atualização: 2026-11-26 (guia: endereço reservado)
+Última atualização: 2026-12-09 (dados da empresa: CNPJ)
 
 ## Estado atual do app
 - Windows: 2.7.0 publicada.
@@ -13,6 +13,12 @@ Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **s
   - Português: https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/pt-BR/guia-de-uso.md
   - English: https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/en/user-guide.md
   - Índice: https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/README.md
+
+## Empresa (desde 2026-12-09)
+- Nome de fantasia (identidade pública): **Primor Labs**.
+- Nome empresarial: ALYSSON CHRISTIANO PRIMOR LTDA. CNPJ 70.531.923/0001-55 (situação ativa).
+- Onde aparece: rodapé do site, página Sobre e textos legais (privacidade, termos, exclusão de conta). No app, só na aba Sobre (a partir da 2.8.0, ainda não publicada; a 2.7.0 publicada ainda mostra o contato antigo).
+- E-mail público, telefone e endereço: aguardam a decisão do idealizador. Enquanto isso, o e-mail é primorlabsdev@gmail.com.
 
 ## Links fixos
 - Windows: https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/raw/main/Folha-a-Folha-Windows.zip

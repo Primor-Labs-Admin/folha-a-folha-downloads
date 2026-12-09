@@ -14,6 +14,8 @@ Aqui ficam os arquivos prontos do Folha a Folha, da Primor Labs. O código não 
 - Para conferir o arquivo, compare com o `SHA256SUMS.txt`.
 - Para instalar, abra o zip e leia o `LEIA-ME.md` de dentro.
 
+Primor Labs é o nome de fantasia de ALYSSON CHRISTIANO PRIMOR LTDA, CNPJ 70.531.923/0001-55. Site: https://www.primorlabs.com.br
+
 **English**
 
 This is where the ready-to-use Folha a Folha files live, from Primor Labs. The source code is not here.
@@ -27,3 +29,5 @@ This is where the ready-to-use Folha a Folha files live, from Primor Labs. The s
 - Only approved versions are published here. Test ("andamento") versions are never published.
 - To check a file, compare it with `SHA256SUMS.txt`.
 - To install, open the zip and read the `LEIA-ME.md` inside.
+
+Primor Labs is the trade name of ALYSSON CHRISTIANO PRIMOR LTDA, a Brazilian limited liability company, CNPJ (Brazilian company registration number) 70.531.923/0001-55. Website: https://www.primorlabs.com.br
