@@ -15,10 +15,10 @@ Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **s
   - Índice: https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/README.md
 
 ## Empresa (desde 2026-12-09)
-- Nome de fantasia (identidade pública): **Primor Labs**.
-- Nome empresarial: ALYSSON CHRISTIANO PRIMOR LTDA. CNPJ 70.531.923/0001-55 (situação ativa).
-- Onde aparece: rodapé do site, página Sobre e textos legais (privacidade, termos, exclusão de conta). No app, só na aba Sobre (a partir da 2.8.0, ainda não publicada; a 2.7.0 publicada ainda mostra o contato antigo).
-- E-mail oficial: contato@primorlabs.com.br (decisão de 09/12/2026). Telefone e endereço: aguardam a decisão do idealizador.
+- Nome público: **Primor Labs**. CNPJ 70.531.923/0001-55 (situação ativa).
+- Contato público: contato@primorlabs.com.br e endereço (Curitiba/PR). Sem telefone por enquanto.
+- Onde aparece: rodapé e página Sobre do site; textos legais do site (termos, privacidade, exclusão de conta) trazem também o nome empresarial, por identificação do vendedor. No app, só na aba Sobre (a partir da 2.8.0, ainda não publicada).
+- Venda: ainda fechada. Texto de venda em preparação, sem publicação.
 
 ## Links fixos
 - Windows: https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/raw/main/Folha-a-Folha-Windows.zip
