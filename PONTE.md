@@ -2,7 +2,13 @@
 
 Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **site** o lê. Só entra aqui o que é público: versões, links, guia e pedidos. Nada interno, nenhuma chave, nenhum dado de cliente.
 
-Última atualização: 2026-12-09 (dados da empresa: CNPJ)
+Última atualização: 2026-12-10 (downloads suspensos no site)
+
+## Aviso de 2026-12-10: downloads suspensos
+- Os downloads do Folha a Folha estão **suspensos por enquanto**. O site já mostra "Em breve" / "Coming soon" no lugar dos botões de Windows e Linux.
+- **Não pôr de volta** botão nem link para os zips até este arquivo avisar que o download reabriu.
+- Os "Links fixos" abaixo ficam só como registro: não usar no site enquanto durar a suspensão.
+- O link do guia de uso pode continuar no site.
 
 ## Estado atual do app
 - Windows: 2.7.0 publicada.
@@ -26,7 +32,7 @@ Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **s
 - Conferência dos arquivos: `SHA256SUMS.txt` neste repositório.
 
 ## Pedidos do app para o site
-- Botões de download apontando para os links acima (texto em português e inglês).
+- Enquanto os downloads estiverem suspensos: manter "Em breve" / "Coming soon" (português e inglês), sem link para os zips.
 - Link "Guia de uso" / "User guide" no site, apontando para o endereço do guia acima (já reservado; o aviso "em preparação" some quando o conteúdo sair).
 
 ## Como as duas pontas se avisam
