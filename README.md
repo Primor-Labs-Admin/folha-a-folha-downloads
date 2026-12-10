@@ -2,32 +2,18 @@
 
 **Português (Brasil)**
 
-Aqui ficam os arquivos prontos do Folha a Folha, da Primor Labs. O código não está aqui.
+**Download suspenso.** O Folha a Folha, da Primor Labs, será lançado em versão fechada. Por enquanto não há arquivos para baixar aqui.
 
-| App | Arquivo | Versão |
-|---|---|---|
-| Windows | [Folha-a-Folha-Windows.zip](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/raw/main/Folha-a-Folha-Windows.zip) | 2.7.0 |
-| Linux | [Folha-a-Folha-Linux.zip](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/raw/main/Folha-a-Folha-Linux.zip) | 2.7.0 |
-
-- Os links não mudam: a cada versão aprovada o arquivo de mesmo nome é trocado pelo novo.
-- Só entram aqui versões aprovadas. Versões de teste ("andamento") nunca são publicadas.
-- Para conferir o arquivo, compare com o `SHA256SUMS.txt`.
-- Para instalar, abra o zip e leia o `LEIA-ME.md` de dentro.
+- O guia de uso continua disponível: [guia/](guia/README.md).
+- Para saber quando o download abrir, veja o site: https://www.primorlabs.com.br
 
 Primor Labs, CNPJ 70.531.923/0001-55. Site: https://www.primorlabs.com.br
 
 **English**
 
-This is where the ready-to-use Folha a Folha files live, from Primor Labs. The source code is not here.
+**Downloads suspended.** Folha a Folha, from Primor Labs, will be released as a closed version. For now there are no files to download here.
 
-| App | File | Version |
-|---|---|---|
-| Windows | [Folha-a-Folha-Windows.zip](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/raw/main/Folha-a-Folha-Windows.zip) | 2.7.0 |
-| Linux | [Folha-a-Folha-Linux.zip](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/raw/main/Folha-a-Folha-Linux.zip) | 2.7.0 |
-
-- The links never change: with each approved version the file with the same name is replaced by the new one.
-- Only approved versions are published here. Test ("andamento") versions are never published.
-- To check a file, compare it with `SHA256SUMS.txt`.
-- To install, open the zip and read the `LEIA-ME.md` inside.
+- The user guide is still available: [guia/](guia/README.md).
+- To find out when downloads open, see the website: https://www.primorlabs.com.br
 
 Primor Labs, CNPJ (Brazilian company registration number) 70.531.923/0001-55. Website: https://www.primorlabs.com.br
