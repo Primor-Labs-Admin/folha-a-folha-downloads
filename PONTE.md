@@ -11,7 +11,8 @@ Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **s
   - Conferência (SHA256): o mesmo nome com `.sha256` no fim, na mesma pasta.
 - Os arquivos antigos na raiz (`raw/main/Folha-a-Folha-Linux.deb` e `SHA256SUMS.txt`) **saíram**. Quem tinha o link antigo deve usar os de cima.
 - Todo download vem com **30 dias grátis, sem cartão e sem cadastro**; a licença se compra no site, à parte.
-- O instalador do Windows ainda **não é assinado** (o SmartScreen avisa). Android (APK): ainda não está aqui.
+- O instalador do Windows ainda **não é assinado** (o SmartScreen avisa).
+- **Android (APK de TESTE)** publicado também (2026-12-20): https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/releases/latest/download/Folha-a-Folha-Android-teste.apk (+ `.sha256`). Casca 0.3.0, Android 7+, assinatura de depuração, fora da loja, ainda não testado em muitos aparelhos. Mostrar sempre com a etiqueta "Versão de teste" / "Test version".
 - O site pode ligar os botões a estes endereços (o projeto do site já preparou, PT e EN).
 
 ## Aviso de 2026-12-18 (substituído pelo de 2026-12-20): download do Linux publicado
@@ -29,7 +30,7 @@ Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **s
 
 ## Estado atual do app
 - Windows e Linux: 1.0.0 disponível (2026-12-20), ver o aviso de 2026-12-20.
-- Android e iPhone: ainda não existem para download. Não pôr botão.
+- Android: APK de **teste** disponível (ver aviso de 2026-12-20). iPhone: não existe. Não pôr botão de iPhone.
 - 2.8.0 (português do Brasil e inglês no app): em preparação, **não publicada**.
 - Guia de uso (para pessoas e para IA de atendimento): **endereço reservado, conteúdo ainda em preparação** (as páginas dizem isso). O conteúdo completo sai junto com a 2.8.0.
   - Português: https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/pt-BR/guia-de-uso.md
