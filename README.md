@@ -2,26 +2,24 @@
 
 **Português (Brasil)**
 
-**Linux (Ubuntu, Linux Mint e derivados): versão 1.0.0 (revisão 2), 18/12/2026.**
+**Versão 1.0.0, 20/12/2026.** Todo download vem com **30 dias de uso grátis, sem cartão e sem cadastro**. Depois, a licença se compra no site: https://www.primorlabs.com.br/comprar.html
 
-- Baixar: [Folha-a-Folha-Linux.deb](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/raw/main/Folha-a-Folha-Linux.deb)
-- Conferir o arquivo: o SHA256 está em [SHA256SUMS.txt](SHA256SUMS.txt) (`sha256sum -c SHA256SUMS.txt`).
-- Instalar: `sudo dpkg -i Folha-a-Folha-Linux.deb` e abrir http://localhost:8080.
-- Esta versão corrige as assinaturas digitais (como as do gov.br) que saíam tortas ao imprimir PDF e traz a opção "Imprimir como imagem".
-- Windows: sem arquivo para baixar por enquanto.
+- **Windows 10 ou 11 (64 bits):** [Folha-a-Folha-Windows-Setup.exe](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/releases/latest/download/Folha-a-Folha-Windows-Setup.exe). Instalador único: servidor, janela do app e bandeja. O Windows pode mostrar o aviso do SmartScreen (o instalador ainda não é assinado): clique em "Mais informações" e "Executar assim mesmo".
+- **Linux (Ubuntu, Linux Mint, Debian e derivados, 64 bits):** [Folha-a-Folha-Linux.deb](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/releases/latest/download/Folha-a-Folha-Linux.deb). Instalar: `sudo apt install ./Folha-a-Folha-Linux.deb`. Traz o servidor e a janela própria (com ícone na bandeja). Abra pelo menu **Folha a Folha** ou em http://localhost:8080.
+- **Conferir o arquivo:** cada arquivo tem um `.sha256` ao lado, na [página de versões](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/releases/latest) (`sha256sum -c Folha-a-Folha-Linux.deb.sha256`).
+- Android (APK): ainda não disponível aqui.
 - O guia de uso: [guia/](guia/README.md).
 
 Primor Labs, CNPJ 70.531.923/0001-55. Site: https://www.primorlabs.com.br
 
 **English**
 
-**Linux (Ubuntu, Linux Mint and derivatives): version 1.0.0 (revision 2), 2026-12-18.**
+**Version 1.0.0, 2026-12-20.** Every download comes with **30 days of free use, no card and no sign-up**. After that, the license is bought on the website: https://www.primorlabs.com.br/en/comprar.html
 
-- Download: [Folha-a-Folha-Linux.deb](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/raw/main/Folha-a-Folha-Linux.deb)
-- Check the file: the SHA256 is in [SHA256SUMS.txt](SHA256SUMS.txt) (`sha256sum -c SHA256SUMS.txt`).
-- Install: `sudo dpkg -i Folha-a-Folha-Linux.deb`, then open http://localhost:8080.
-- This version fixes digital signatures (such as the gov.br ones) that printed crooked when printing a PDF, and adds the "Print as image" option.
-- Windows: no file to download for now.
+- **Windows 10 or 11 (64-bit):** [Folha-a-Folha-Windows-Setup.exe](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/releases/latest/download/Folha-a-Folha-Windows-Setup.exe). A single installer: server, app window and tray icon. Windows may show a SmartScreen warning (the installer is not signed yet): click "More info" then "Run anyway".
+- **Linux (Ubuntu, Linux Mint, Debian and derivatives, 64-bit):** [Folha-a-Folha-Linux.deb](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/releases/latest/download/Folha-a-Folha-Linux.deb). Install: `sudo apt install ./Folha-a-Folha-Linux.deb`. It includes the server and the app's own window (with a tray icon). Open it from the **Folha a Folha** menu or at http://localhost:8080.
+- **Check the file:** each file has a `.sha256` next to it on the [releases page](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/releases/latest) (`sha256sum -c Folha-a-Folha-Linux.deb.sha256`).
+- Android (APK): not available here yet.
 - The user guide: [guia/](guia/README.md).
 
 Primor Labs, CNPJ (Brazilian company registration number) 70.531.923/0001-55. Website: https://www.primorlabs.com.br
