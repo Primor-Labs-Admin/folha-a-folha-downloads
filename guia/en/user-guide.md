@@ -1,6 +1,6 @@
 # Folha a Folha: user guide
 
-Version described: **1.0.0** (Windows and Linux). Updated on 21 Dec 2026.
+Version described: **1.0.1** (Windows and Linux). Updated on 21 Dec 2026.
 
 This guide has two readers: **people** who install and use Folha a Folha, and **support assistants** (including AI) who answer customers' questions. The illustrated step-by-step is in the [manual on the website](https://www.primorlabs.com.br/en/manual.html); plans and prices are at [primorlabs.com.br/en/precos.html](https://www.primorlabs.com.br/en/precos.html). This text only states what is safe to say; where something depends on the customer's device or was not tested, it says so.
 
@@ -14,7 +14,7 @@ Folha a Folha controls **print quotas per person and per printer**, in schools, 
 
 ## 2. Installing
 
-Every download comes with **30 free days**, no card and no sign-up. Files are on the product page (always the latest version), with a SHA256 code next to each button for checking.
+Every download comes with **30 free days**, no card needed. To download, the product page asks for an **email and a Brazilian CPF or CNPJ number** (to record the download; there is no payment at this step) and then gives the file link, valid for 15 minutes, together with the checksum (SHA256). It is always the latest version.
 
 **Windows (10 version 1903 or newer, or 11; 64-bit).** Single installer `Folha-a-Folha-Windows-Setup.exe`: asks for administrator permission (allows the program through the Windows firewall on private networks), installs server and client (or just one), brings Python and SumatraPDF, and downloads Poppler and Ghostscript from their official sites at the end (internet needed). The Windows network must be set to **Private**. The installer is **not signed yet**: SmartScreen may warn about an "unknown publisher".
 

@@ -1,6 +1,6 @@
 # Folha a Folha: guia de uso
 
-Versão descrita: **1.0.0** (Windows e Linux). Atualizado em 21/12/2026.
+Versão descrita: **1.0.1** (Windows e Linux). Atualizado em 21/12/2026.
 
 Este guia é para duas leituras: **pessoas** que instalam e usam o Folha a Folha, e **assistentes de atendimento** (inclusive de IA) que respondem dúvidas de clientes. O passo a passo ilustrado fica no [manual do site](https://www.primorlabs.com.br/manual.html); os planos e preços, em [primorlabs.com.br/precos.html](https://www.primorlabs.com.br/precos.html). Este texto descreve só o que é seguro afirmar; onde algo depende do aparelho do cliente ou não foi testado, está dito.
 
@@ -14,7 +14,7 @@ O Folha a Folha controla **cotas de impressão por pessoa e por impressora**, em
 
 ## 2. Instalar
 
-Todo download vem com **30 dias grátis**, sem cartão e sem cadastro. Arquivos na página do produto (sempre a versão mais recente) e conferência pelo código SHA256 ao lado de cada botão.
+Todo download vem com **30 dias grátis**, sem cartão. Para baixar, a página do produto pede **e-mail e CPF ou CNPJ** (para registrar o download; não há pagamento nessa etapa) e então entrega o link do arquivo, que vale por 15 minutos, junto com o código de conferência (SHA256). É sempre a versão mais recente.
 
 **Windows (10 versão 1903 ou mais novo, ou 11; 64 bits).** Instalador único `Folha-a-Folha-Windows-Setup.exe`: pede permissão de administrador (libera o programa no firewall do Windows nas redes privadas), instala servidor e cliente (ou só um deles), já traz Python e SumatraPDF, e baixa Poppler e Ghostscript dos sites oficiais ao final (precisa de internet). A rede do Windows deve estar como **Privada**. O instalador **ainda não é assinado**: o SmartScreen pode avisar "editor desconhecido".
 
