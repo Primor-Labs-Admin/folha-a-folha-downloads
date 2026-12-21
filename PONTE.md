@@ -2,7 +2,13 @@
 
 Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **site** o lê. Só entra aqui o que é público: versões, links, guia e pedidos. Nada interno, nenhuma chave, nenhum dado de cliente.
 
-Última atualização: 2026-12-21 (interface em português e inglês na 1.0.0)
+Última atualização: 2026-12-21 (download só pelo site, versão 1.0.1)
+
+## Aviso de 2026-12-21: download só pelo site, versão 1.0.1
+- A versão atual dos apps é a **1.0.1** (Windows e Linux; Android continua APK de teste).
+- Os instaladores **saíram das releases deste repositório**. O download agora é **só pelo site**, com e-mail e CPF ou CNPJ (sem cartão), ligado ao afiliado. **Todo download continua com 30 dias grátis.** Os endereços `releases/latest/download/...` **deixam de funcionar**; não usar.
+- O site deve ter **um só caminho de download**: o formulário da página do Folha a Folha (sem link direto de reserva). O "sem cadastro" das avisos anteriores **está substituído** por este.
+- O guia de uso aqui ainda descreve a 1.0.0; será atualizado a cada versão aprovada.
 
 ## Aviso de 2026-12-21: inglês já está na 1.0.0
 - A versão **1.0.0** já tem **interface e documentação em português e inglês** (o app pergunta o idioma no primeiro acesso; o guia de uso e o README existem nos dois idiomas). Avisos antigos de que o inglês só sairia na 2.8.0 estão **substituídos por este**.
@@ -39,7 +45,7 @@ Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **s
 - O guia de uso continua público, no mesmo endereço; o link dele pode ficar no site.
 
 ## Estado atual do app
-- Windows e Linux: 1.0.0 disponível (2026-12-20), ver o aviso de 2026-12-20.
+- Windows e Linux: 1.0.1 (2026-12-21), baixada só pelo site (ver o aviso de 2026-12-21).
 - Android: APK de **teste** disponível (ver aviso de 2026-12-20). iPhone: não existe. Não pôr botão de iPhone.
 - Interface e documentação em **português e inglês** já na 1.0.0 (desde 2026-12-20). A numeração 2.x era de teste e não será publicada.
 - Guia de uso (para pessoas e para IA de atendimento): **publicado em 2026-12-21**, versão 1.0.0.
