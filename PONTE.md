@@ -2,7 +2,12 @@
 
 Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **site** o lê. Só entra aqui o que é público: versões, links, guia e pedidos. Nada interno, nenhuma chave, nenhum dado de cliente.
 
-Última atualização: 2026-12-21 (guia de uso publicado, versão 1.0.0)
+Última atualização: 2026-12-21 (interface em português e inglês na 1.0.0)
+
+## Aviso de 2026-12-21: inglês já está na 1.0.0
+- A versão **1.0.0** já tem **interface e documentação em português e inglês** (o app pergunta o idioma no primeiro acesso; o guia de uso e o README existem nos dois idiomas). Avisos antigos de que o inglês só sairia na 2.8.0 estão **substituídos por este**.
+- O site pode **tirar** das páginas em inglês a frase de que a interface do app é só em português.
+- **Android continua versão de teste** (APK, fora da loja): mostrar sempre com a etiqueta "Versão de teste" / "Test version".
 
 ## Aviso de 2026-12-21: guia de uso publicado
 - O **guia de uso** (pessoas e IA de atendimento, em português e inglês) foi publicado, descrevendo a versão 1.0.0: [português](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/pt-BR/guia-de-uso.md), [English](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/en/user-guide.md), índice em `guia/README.md`.
@@ -36,7 +41,7 @@ Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **s
 ## Estado atual do app
 - Windows e Linux: 1.0.0 disponível (2026-12-20), ver o aviso de 2026-12-20.
 - Android: APK de **teste** disponível (ver aviso de 2026-12-20). iPhone: não existe. Não pôr botão de iPhone.
-- 2.8.0 (português do Brasil e inglês no app): em preparação, **não publicada**.
+- Interface e documentação em **português e inglês** já na 1.0.0 (desde 2026-12-20). A numeração 2.x era de teste e não será publicada.
 - Guia de uso (para pessoas e para IA de atendimento): **publicado em 2026-12-21**, versão 1.0.0.
   - Português: https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/pt-BR/guia-de-uso.md
   - English: https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/en/user-guide.md
