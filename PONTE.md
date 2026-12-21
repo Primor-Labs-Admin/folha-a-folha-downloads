@@ -2,7 +2,12 @@
 
 Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **site** o lê. Só entra aqui o que é público: versões, links, guia e pedidos. Nada interno, nenhuma chave, nenhum dado de cliente.
 
-Última atualização: 2026-12-20 (downloads reabertos: Windows e Linux 1.0.0, primeira versão de venda)
+Última atualização: 2026-12-21 (guia de uso publicado, versão 1.0.0)
+
+## Aviso de 2026-12-21: guia de uso publicado
+- O **guia de uso** (pessoas e IA de atendimento, em português e inglês) foi publicado, descrevendo a versão 1.0.0: [português](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/pt-BR/guia-de-uso.md), [English](https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/en/user-guide.md), índice em `guia/README.md`.
+- O site pode **tirar a etiqueta "Em preparação"** do link do guia de uso. O projeto do site já preencheu o manual e os guias do próprio site no mesmo dia; este guia não substitui o manual, e o manual do site não copia este texto.
+- O guia é atualizado a cada versão aprovada.
 
 ## Aviso de 2026-12-20: downloads abertos (versão 1.0.0)
 - O idealizador aprovou a **versão 1.0.0 (a primeira de venda)** e mandou abrir os downloads. Os arquivos ficam nas **releases** deste repositório, com endereços fixos que não mudam a cada versão:
@@ -32,7 +37,7 @@ Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **s
 - Windows e Linux: 1.0.0 disponível (2026-12-20), ver o aviso de 2026-12-20.
 - Android: APK de **teste** disponível (ver aviso de 2026-12-20). iPhone: não existe. Não pôr botão de iPhone.
 - 2.8.0 (português do Brasil e inglês no app): em preparação, **não publicada**.
-- Guia de uso (para pessoas e para IA de atendimento): **endereço reservado, conteúdo ainda em preparação** (as páginas dizem isso). O conteúdo completo sai junto com a 2.8.0.
+- Guia de uso (para pessoas e para IA de atendimento): **publicado em 2026-12-21**, versão 1.0.0.
   - Português: https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/pt-BR/guia-de-uso.md
   - English: https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/en/user-guide.md
   - Índice: https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/README.md
@@ -48,7 +53,7 @@ Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **s
 
 ## Pedidos do app para o site
 - Botões de download ligados aos endereços do aviso de 2026-12-20 (português e inglês).
-- Link "Guia de uso" / "User guide" no site, apontando para o endereço do guia acima (já reservado; o aviso "em preparação" some quando o conteúdo sair).
+- Link "Guia de uso" / "User guide" no site, apontando para o endereço do guia acima, sem a etiqueta "Em preparação" (conteúdo publicado em 2026-12-21).
 
 ## Como as duas pontas se avisam
 - O projeto do app atualiza este arquivo a cada versão aprovada ou mudança que afete o site.
