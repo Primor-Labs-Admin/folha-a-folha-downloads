@@ -8,7 +8,7 @@ Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **s
 - O prazo de arrependimento das compras pelo site passou de **7 para 14 dias** (decisão do idealizador; o mínimo legal é 7). O site mostra "Desistência em 14 dias" / "14-day withdrawal".
 - Nova página no site: **Como cancelar** (`como-cancelar.html`, em inglês `en/como-cancelar.html`). Diz que o cliente pede por e-mail ao atendimento, que o reembolso sai pelo mesmo meio de pagamento, que a licença passa a cancelada, que o app deixa de valer na próxima conferência online (a cada 7 dias) e que os dados do cliente não são apagados.
 - A **conferência online do app continua a cada 7 dias** (com 15 dias de tolerância sem internet). Só o prazo de arrependimento mudou.
-- Depois dos **14 dias** a compra **não pode mais ser cancelada nem reembolsada** (decisão do idealizador, 22/12/2026). Esta empresa não é advogado nem contador. Nada foi publicado sobre parar a renovação do cartão depois do prazo.
+- Os 14 dias contam **só da primeira compra**, não de cada mensalidade. **Depois dos 14 dias não há reembolso**: o cliente usa o app até o fim do período já pago. Quem paga no cartão em assinatura pode **parar a renovação a qualquer momento**, sem devolução (decisões do idealizador, 22/12/2026). Esta empresa não é advogado nem contador.
 - O guia de uso ganhou uma linha sobre arrependimento para o atendimento.
 
 ## Aviso de 2026-12-21: download só pelo site, versão 1.0.1
