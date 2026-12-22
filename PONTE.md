@@ -2,7 +2,13 @@
 
 Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **site** o lê. Só entra aqui o que é público: versões, links, guia e pedidos. Nada interno, nenhuma chave, nenhum dado de cliente.
 
-Última atualização: 2026-12-22 (prazo de arrependimento de 14 dias e página Como cancelar)
+
+## Aviso de 2026-12-22: "Reenviar minha chave"
+- Quem perdeu a chave de ativação passa a poder pedir de novo, sozinho, pela página de **Suporte** do site (formulário "Reenviar minha chave" / "Resend my key"). Informa o e-mail da compra; se houver licença ativa nele, a **mesma chave** chega a esse e-mail em alguns minutos.
+- A resposta do servidor é sempre a mesma, exista ou não compra com aquele e-mail (não revela quem é cliente). Há limites: no máximo 1 envio a cada 10 minutos por licença, 4 por dia, e pedidos em excesso por IP ou e-mail são ignorados em silêncio. A chave nunca aparece na tela, só no e-mail.
+- Rota usada pelo site: `POST https://licencas.primorlabs.com.br/v1/reenviar-chave` com `{"email": "...", "idioma": "pt-BR" ou "en"}`. Resposta `{"ok": true}`; 400 só se o e-mail tiver formato inválido.
+- Depende de o servidor de licenças ter sido atualizado. Enquanto não for, o formulário não deve ser publicado. A política de privacidade ganhou o trecho "Reenviar a chave" (âncora `#chave`).
+Última atualização: 2026-12-22 (reenviar minha chave; prazo de arrependimento de 14 dias e página Como cancelar)
 
 ## Aviso de 2026-12-22: arrependimento em 14 dias e página Como cancelar
 - O prazo de arrependimento das compras pelo site passou de **7 para 14 dias** (decisão do idealizador; o mínimo legal é 7). O site mostra "Desistência em 14 dias" / "14-day withdrawal".
