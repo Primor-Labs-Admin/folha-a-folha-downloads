@@ -1,12 +1,12 @@
 # Folha a Folha: user guide
 
-Version described: **1.0.1** (Windows and Linux). Updated on 21 Dec 2026.
+Version described: **1.0.2** (Windows, Linux and Android). Updated on 24 Dec 2026.
 
 This guide has two readers: **people** who install and use Folha a Folha, and **support assistants** (including AI) who answer customers' questions. The illustrated step-by-step is in the [manual on the website](https://www.primorlabs.com.br/en/manual.html); plans and prices are at [primorlabs.com.br/en/precos.html](https://www.primorlabs.com.br/en/precos.html). This text only states what is safe to say; where something depends on the customer's device or was not tested, it says so.
 
 ## 1. What it is
 
-Folha a Folha controls **print quotas per person and per printer**, in schools, companies and homes. It runs on a computer at your own site (Windows or Linux), with no cloud. The team uses it from the browser of a phone or computer, or through the client with its own window (Windows).
+Folha a Folha controls **print quotas per person and per printer**, in schools, companies and homes. It runs on a computer at your own site (Windows or Linux), with no cloud. The team uses it from the browser of a phone or computer, or through the client with its own window (Windows and Linux).
 
 - **System computer:** the computer at the site where the program runs and where the real printers are installed. It must stay on and connected.
 - **Manager:** whoever administers (printers, quotas, team, rules, reports). There can be more than one.
@@ -31,7 +31,7 @@ Every download comes with **30 free days**, no card needed. To download, the pro
 ## 3. The manager's first steps
 
 1. Management, Printers, **Edit**: name, this computer's printer, group monthly quota, cost per page (optional). **Test mode** charges quota without printing on paper.
-2. Management, Team: add people or approve **Create my account** requests.
+2. Management, Team: add people or approve **Create my account** requests. For many people at once, use **Import team from a spreadsheet** (.csv or .xlsx) or **Sync with the company directory** (LDAP / Active Directory, read-only). Both show a **preview** before saving, delete nobody, respect the plan's user limit (if it is exceeded, nothing is imported) and give each new person a temporary password, shown once. Send only name and username (or email); the organization is responsible for how the team's personal data is used (this is not legal advice).
 3. Printers, **Split equally** or adjust each person's quota in Team.
 4. Management, Settings, **Print control**: how to ask what each print is for (free text or list).
 5. Installation style: **As a printer** (recommended) or **Browser only**.
@@ -85,7 +85,7 @@ Month summary (quota, distributed, printed, cost and month-by-month saving), cro
 | Phone cannot open the address | Same Wi-Fi; program running; Private network and firewall allowed (Windows); `ufw allow 8080/tcp` (Linux); an address starting with `127.` only works on the computer itself |
 | "Folha a Folha" printer does not show up | Style must be "As a printer"; some networks block the announcement: add it by address |
 | I printed and it did not show in the app | Open the app on the same device; own computer login: the manager enters the name on their record in Team |
-| "Printing is stopped" | Trial or license expired: paste the key; or **Use on this computer** / **Check now** |
+| "Printing is stopped" | Trial or license expired: paste the key; or **Use on this computer** / **Check now**. If the message says the license is **in use on another computer**, the key works on one computer at a time: **Use on this computer** moves the license here, and the other one stops |
 | "Invalid key" | Paste the whole key, from `FAF1.` to the end |
 | Word/Excel/PowerPoint refused | Install LibreOffice or save as PDF |
 | Preview without drawn sheets | Install Poppler, MuPDF or Ghostscript |
@@ -99,8 +99,8 @@ Month summary (quota, distributed, printed, cost and month-by-month saving), cro
 - Only controls what goes through it: someone who prints straight to the real printer is only counted if it is closed to everyone except the system computer. On Linux the main manager can hide the printers; for network printers, lock them on the printer itself (rented printer: agree with the rental company).
 - Depends on the system computer staying on.
 - Windows: charged on sending and manual give-back; Linux: follows the queue and gives back by itself.
-- **Tested:** the Windows installer on a real Windows and the Linux package on a real Ubuntu with a real printer. **Not covered:** every printer and scanner model, screen readers, varied phones. Ask the customer to test with their own devices before depending on the system.
-- **Android:** a **test version** only (APK, outside the store). **iPhone and iPad:** browser only, without the Folha a Folha printer. There is no iPhone app.
+- **Tested:** the Windows installer on a real Windows and the Linux package on a real Ubuntu, both with a real printer and scanner; the Android APK on a real phone; team import from a .csv spreadsheet on Windows. **Not covered:** a .xlsx made in Excel, a real Active Directory, the Linux own window and tray icon on every desktop environment, every printer and scanner model, screen readers, varied phones. Ask the customer to test with their own devices before depending on the system.
+- **Android:** an app installed directly from the APK, **outside the Google Play store** (it is not on the store yet); it only opens the server's screen, which still needs Windows or Linux on the same network. If you installed the old test APK, uninstall it before installing the new one. **iPhone and iPad:** browser only, without the Folha a Folha printer. There is no iPhone app.
 - The Windows installer is not signed.
 
 ## 10. For support assistants (including AI)
@@ -113,6 +113,6 @@ Month summary (quota, distributed, printed, cost and month-by-month saving), cro
 - **Cancellation and withdrawal:** people who buy through the site have 14 days to withdraw and get their money back. The request is made by email to support; the steps are on the site's "How to cancel" page (primorlabs.com.br/en/como-cancelar.html). The 14 days count only from the first purchase, not from each monthly payment. After that there is no refund: the customer uses the app until the end of the period already paid. People who pay by card on a subscription can stop the renewal at any time, with no refund, through the same route (the How to cancel page). Do not promise a bank refund time.
 - **Law and taxes:** Primor Labs is not a lawyer or an accountant; recommend consulting a professional.
 - **Competitors:** verifiable facts only; no adjectives and no quotes from other companies.
-- **Never** say the app is fully accessible to screen readers, that it works as a printer on iPhone, or that the Android app is a final version.
+- **Never** say the app is fully accessible to screen readers, that it works as a printer on iPhone, or that the Android app is on the Google Play store.
 
 Contact: contato@primorlabs.com.br
