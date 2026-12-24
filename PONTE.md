@@ -3,6 +3,15 @@
 Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **site** o lê. Só entra aqui o que é público: versões, links, guia e pedidos. Nada interno, nenhuma chave, nenhum dado de cliente.
 
 
+## Aviso de 2026-12-24: versão 1.0.2 e Android deixa de ser "teste"
+- A versão atual dos apps é a **1.0.2**: Windows (instalador .exe), Linux (.deb) e Android (APK). O download continua **só pelo site**, com e-mail e CPF ou CNPJ (ou documento de estrangeiro), sem cartão, e todo download traz 30 dias grátis. Os endereços `releases/latest/download/...` deste repositório continuam sem funcionar; não usar.
+- **Novidades da 1.0.2 (servidor Windows e Linux):** importar a equipe por planilha (.csv ou .xlsx) e sincronizar a equipe com o diretório da empresa (LDAP / Active Directory, só leitura). Os dois são opcionais e feitos por quem administra o app, em Gestão, Equipe. O app foi testado pelo idealizador em Windows, Ubuntu e Android reais; planilha .xlsx feita no Excel e Active Directory real ainda não foram testados.
+- **Android:** o APK **deixa de ser "de teste"**. O arquivo passa a se chamar `Folha-a-Folha-Android.apk` (antes `Folha-a-Folha-Android-teste.apk`), é a casca 0.3.0 e vem assinado com a chave definitiva. Continua **fora da loja** (a publicação no Google Play ainda não aconteceu). O site pode **tirar a etiqueta "Versão de teste" / "Test version"** do Android e do que for só do Android.
+- **Quem já instalou o APK de teste precisa desinstalar antes de instalar o novo:** a assinatura é outra e o Android não atualiza por cima. Vale um aviso curto na página de download do Android, em português e inglês.
+- O instalador do Windows continua **sem assinatura de código** (o SmartScreen avisa). A conferência do arquivo é o SHA256 mostrado no download.
+- O guia de uso daqui ainda descreve a 1.0.0; será atualizado na próxima rodada do guia.
+Última atualização: 2026-12-24
+
 ## Aviso de 2026-12-22: "Reenviar minha chave"
 - Quem perdeu a chave de ativação passa a poder pedir de novo, sozinho, pela página de **Suporte** do site (formulário "Reenviar minha chave" / "Resend my key"). Informa o e-mail da compra; se houver licença ativa nele, a **mesma chave** chega a esse e-mail em alguns minutos.
 - A resposta do servidor é sempre a mesma, exista ou não compra com aquele e-mail (não revela quem é cliente). Há limites: no máximo 1 envio a cada 10 minutos por licença, 4 por dia, e pedidos em excesso por IP ou e-mail são ignorados em silêncio. A chave nunca aparece na tela, só no e-mail.
@@ -58,8 +67,8 @@ Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **s
 - O guia de uso continua público, no mesmo endereço; o link dele pode ficar no site.
 
 ## Estado atual do app
-- Windows e Linux: 1.0.1 (2026-12-21), baixada só pelo site (ver o aviso de 2026-12-21).
-- Android: APK de **teste** disponível (ver aviso de 2026-12-20). iPhone: não existe. Não pôr botão de iPhone.
+- Windows, Linux e Android: **1.0.2** (2026-12-24), baixada só pelo site (ver o aviso de 2026-12-24).
+- Android: APK `Folha-a-Folha-Android.apk`, fora da loja, já **não é "de teste"** (ver aviso de 2026-12-24). iPhone: não existe. Não pôr botão de iPhone.
 - Interface e documentação em **português e inglês** já na 1.0.0 (desde 2026-12-20). A numeração 2.x era de teste e não será publicada.
 - Guia de uso (para pessoas e para IA de atendimento): **publicado em 2026-12-21**, versão 1.0.0.
   - Português: https://github.com/Primor-Labs-Admin/folha-a-folha-downloads/blob/main/guia/pt-BR/guia-de-uso.md
