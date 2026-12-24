@@ -9,7 +9,7 @@ Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **s
 - **Android:** o APK **deixa de ser "de teste"**. O arquivo passa a se chamar `Folha-a-Folha-Android.apk` (antes `Folha-a-Folha-Android-teste.apk`), é a casca 0.3.0 e vem assinado com a chave definitiva. Continua **fora da loja** (a publicação no Google Play ainda não aconteceu). O site pode **tirar a etiqueta "Versão de teste" / "Test version"** do Android e do que for só do Android.
 - **Quem já instalou o APK de teste precisa desinstalar antes de instalar o novo:** a assinatura é outra e o Android não atualiza por cima. Vale um aviso curto na página de download do Android, em português e inglês.
 - O instalador do Windows continua **sem assinatura de código** (o SmartScreen avisa). A conferência do arquivo é o SHA256 mostrado no download.
-- O guia de uso daqui ainda descreve a 1.0.0; será atualizado na próxima rodada do guia.
+- O **guia de uso** daqui foi atualizado para a **1.0.2** em 2026-12-24 (português e inglês): importar equipe, licença em uso em outro computador e Android fora da loja. O **manual e os guias do site** ainda dizem "1.0.0 e 1.0.1": pedido ao projeto do site revisar para a 1.0.2 (importar equipe por planilha e diretório, Android sem "teste").
 Última atualização: 2026-12-24
 
 ## Aviso de 2026-12-22: "Reenviar minha chave"
