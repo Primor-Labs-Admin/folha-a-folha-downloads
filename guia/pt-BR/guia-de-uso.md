@@ -1,12 +1,12 @@
 # Folha a Folha: guia de uso
 
-Versão descrita: **1.0.1** (Windows e Linux). Atualizado em 21/12/2026.
+Versão descrita: **1.0.2** (Windows, Linux e Android). Atualizado em 24/12/2026.
 
 Este guia é para duas leituras: **pessoas** que instalam e usam o Folha a Folha, e **assistentes de atendimento** (inclusive de IA) que respondem dúvidas de clientes. O passo a passo ilustrado fica no [manual do site](https://www.primorlabs.com.br/manual.html); os planos e preços, em [primorlabs.com.br/precos.html](https://www.primorlabs.com.br/precos.html). Este texto descreve só o que é seguro afirmar; onde algo depende do aparelho do cliente ou não foi testado, está dito.
 
 ## 1. O que é
 
-O Folha a Folha controla **cotas de impressão por pessoa e por impressora**, em escolas, empresas e casas. Roda num computador do próprio lugar (Windows ou Linux), sem nuvem. A equipe usa pelo navegador do celular ou do computador, ou pelo cliente com janela própria (Windows).
+O Folha a Folha controla **cotas de impressão por pessoa e por impressora**, em escolas, empresas e casas. Roda num computador do próprio lugar (Windows ou Linux), sem nuvem. A equipe usa pelo navegador do celular ou do computador, ou pelo cliente com janela própria (Windows e Linux).
 
 - **Computador do sistema:** o computador do lugar onde o programa roda e onde as impressoras de verdade estão instaladas. Precisa ficar ligado e na rede.
 - **Gestor:** quem administra (impressoras, cotas, equipe, regras, relatórios). Pode haver mais de um.
@@ -31,7 +31,7 @@ Todo download vem com **30 dias grátis**, sem cartão. Para baixar, a página d
 ## 3. Primeiros passos do gestor
 
 1. Gestão, Impressoras, **Editar**: nome, impressora deste computador, cota mensal do grupo, custo por página (opcional). **Modo teste** desconta cota sem imprimir no papel.
-2. Gestão, Equipe: cadastrar pessoas ou aprovar pedidos de **Criar meu cadastro**.
+2. Gestão, Equipe: cadastrar pessoas ou aprovar pedidos de **Criar meu cadastro**. Para muita gente de uma vez, use **Importar equipe por planilha** (.csv ou .xlsx) ou **Sincronizar com o diretório da empresa** (LDAP / Active Directory, só leitura). Os dois mostram uma **prévia** antes de gravar, não apagam ninguém, respeitam o limite de usuários do plano (se passar, nada é importado) e dão a cada pessoa nova uma senha provisória, mostrada uma vez. Mande só nome e usuário (ou e-mail); a organização responde pelo uso dos dados pessoais da equipe (isto não é parecer jurídico).
 3. Impressoras, **Dividir igualmente** ou ajustar a cota de cada pessoa em Equipe.
 4. Gestão, Ajustes, **Controle de impressão**: como perguntar para que é cada impressão (campo livre ou lista).
 5. Estilo de instalação: **Como impressora** (recomendado) ou **Só pelo navegador**.
@@ -85,7 +85,7 @@ Resumo do mês (cota, distribuído, impresso, gasto e economia mês a mês), con
 | Celular não abre o endereço | Mesmo Wi-Fi; programa rodando; rede Privada e firewall liberado (Windows); `ufw allow 8080/tcp` (Linux); endereço que começa com `127.` só vale no próprio computador |
 | Impressora "Folha a Folha" não aparece | Estilo precisa ser "Como impressora"; algumas redes bloqueiam o anúncio: adicionar pelo endereço |
 | Imprimi e não apareceu no app | Abrir o app no mesmo aparelho; login próprio no computador: o gestor põe o nome na ficha em Equipe |
-| "A impressão está parada" | Avaliação ou licença vencida: colar a chave; ou **Usar neste computador** / **Conferir agora** |
+| "A impressão está parada" | Avaliação ou licença vencida: colar a chave; ou **Usar neste computador** / **Conferir agora**. Se a mensagem disser que a licença está **em uso em outro computador**, a chave vale para um computador por vez: **Usar neste computador** passa a licença para este, e o outro para |
 | "Chave inválida" | Colar a chave inteira, de `FAF1.` ao fim |
 | Word/Excel/PowerPoint recusado | Instalar o LibreOffice ou salvar como PDF |
 | Prévia sem folhas desenhadas | Instalar Poppler, MuPDF ou Ghostscript |
@@ -99,8 +99,8 @@ Resumo do mês (cota, distribuído, impresso, gasto e economia mês a mês), con
 - Só controla o que passa por ele: quem imprime direto na impressora de verdade só é contado se ela estiver fechada para todos menos o computador do sistema. No Linux o gestor principal pode esconder as impressoras; em rede, fecha-se na própria impressora (em impressora alugada, combinar com a locadora).
 - Depende do computador do sistema ficar ligado.
 - Windows: desconto no envio e devolução manual; Linux: acompanha a fila e devolve sozinho.
-- **Testado:** o instalador do Windows num Windows de verdade e o pacote do Linux num Ubuntu de verdade com impressora de verdade. **Não coberto:** todos os modelos de impressora e scanner, leitores de tela, celulares variados. Peça ao cliente para testar com os aparelhos dele antes de depender do sistema.
-- **Android:** apenas **versão de teste** (APK, fora da loja). **iPhone e iPad:** só navegador, sem a impressora Folha a Folha. Não existe app para iPhone.
+- **Testado:** o instalador do Windows num Windows de verdade e o pacote do Linux num Ubuntu de verdade, ambos com impressora e scanner de verdade; o APK do Android num celular de verdade; a importação de equipe por planilha .csv no Windows. **Não coberto:** planilha .xlsx feita no Excel, Active Directory real, a janela própria e o ícone de bandeja do Linux em todos os ambientes de área de trabalho, todos os modelos de impressora e scanner, leitores de tela, celulares variados. Peça ao cliente para testar com os aparelhos dele antes de depender do sistema.
+- **Android:** app instalado direto pelo APK, **fora da loja do Google Play** (ainda não está na loja); só abre a tela do servidor, que continua precisando do Windows ou do Linux na mesma rede. Quem instalou o APK de teste antigo precisa desinstalá-lo antes de instalar o novo. **iPhone e iPad:** só navegador, sem a impressora Folha a Folha. Não existe app para iPhone.
 - O instalador do Windows não é assinado.
 
 ## 10. Para assistentes de atendimento (incluindo IA)
@@ -113,6 +113,6 @@ Resumo do mês (cota, distribuído, impresso, gasto e economia mês a mês), con
 - **Cancelamento e arrependimento:** quem compra pelo site tem 14 dias para desistir e receber o dinheiro de volta. O pedido é feito por e-mail ao atendimento; os passos estão na página "Como cancelar" do site (primorlabs.com.br/como-cancelar.html). Os 14 dias contam só da primeira compra, não de cada mensalidade. Depois deles não há reembolso: o cliente usa o app até o fim do período já pago. Quem paga no cartão em assinatura pode parar a renovação a qualquer momento, sem devolução, pedindo pelo mesmo caminho (página Como cancelar). Não prometa prazo de devolução do banco.
 - **Lei e impostos:** a Primor Labs não é advogado nem contador; recomende consultar um profissional.
 - **Concorrentes:** só fatos verificáveis; não compare com adjetivos nem dê orçamento de outras empresas.
-- **Nunca** diga que o app é totalmente acessível a leitores de tela, que funciona em iPhone como impressora ou que o Android é versão final.
+- **Nunca** diga que o app é totalmente acessível a leitores de tela, que funciona em iPhone como impressora ou que o app Android está na loja do Google Play.
 
 Contato: contato@primorlabs.com.br
