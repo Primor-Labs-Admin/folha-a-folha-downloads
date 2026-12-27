@@ -3,6 +3,11 @@
 Este arquivo é mantido pelo projeto **Folha a Folha** (o app). O projeto do **site** o lê. Só entra aqui o que é público: versões, links, guia e pedidos. Nada interno, nenhuma chave, nenhum dado de cliente.
 
 
+## Aviso de 2026-12-27: venda ao exterior aberta
+- A venda em **dólar, por cartão internacional (Stripe)** está aberta na versão em inglês do site, testada em produção em 27/12/2026 (compra, chave por e-mail, cancelamento e reembolso). Preços por mês: Casa US$ 7, Pequeno US$ 17, Médio US$ 37, Grande US$ 79, Rede US$ 149; anual = 10 mensalidades. Em reais (Mercado Pago, cartão ou Pix) segue só no site em português.
+- O app não muda: mesma chave e mesma conferência online. Os 14 dias de arrependimento valem também para o dólar.
+Última atualização: 2026-12-27
+
 ## Aviso de 2026-12-24: versão 1.0.2 e Android deixa de ser "teste"
 - A versão atual dos apps é a **1.0.2**: Windows (instalador .exe), Linux (.deb) e Android (APK). O download continua **só pelo site**, com e-mail e CPF ou CNPJ (ou documento de estrangeiro), sem cartão, e todo download traz 30 dias grátis. Os endereços `releases/latest/download/...` deste repositório continuam sem funcionar; não usar.
 - **Novidades da 1.0.2 (servidor Windows e Linux):** importar a equipe por planilha (.csv ou .xlsx) e sincronizar a equipe com o diretório da empresa (LDAP / Active Directory, só leitura). Os dois são opcionais e feitos por quem administra o app, em Gestão, Equipe. O app foi testado pelo idealizador em Windows, Ubuntu e Android reais; planilha .xlsx feita no Excel e Active Directory real ainda não foram testados.
